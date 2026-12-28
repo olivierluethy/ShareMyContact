@@ -3,7 +3,7 @@
   <h1>ShareMyContact</h1>
   <p><b>Share a digital contact card with a single link — no app, no account, no backend.</b><br/>A privacy-first contact card that lives entirely inside a URL and exports a standards-compliant vCard.</p>
   <p>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="Next.js 16" src="https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs">
     <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca?logo=react">
     <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript">
@@ -98,8 +98,8 @@ full deploy guide, privacy invariants and smoke tests.
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
